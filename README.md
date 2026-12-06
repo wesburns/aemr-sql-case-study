@@ -1,7 +1,7 @@
 # AEMR Forced Outage Analysis (SQL + Tableau)
 
 **Tools:** SQL (SQLite in Google Colab), Tableau Public
-**Story:** [View the Tableau story](TABLEAU_STORY_LINK)
+**Story:** [View the Tableau story](https://public.tableau.com/app/profile/wes.burns/viz/SQLPresentation_17964868820360/AEMRStory)
 
 ## Business problem
 The American Energy Market Regulator (AEMR) keeps the U.S. energy network reliable. Management saw a large number of outages across 2016 and 2017 and wanted to know what was driving them. Forced outages matter most: they are unplanned, they are the only type AEMR penalizes, and if enough providers go offline at once, demand can outrun supply.
